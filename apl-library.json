@@ -1,0 +1,20 @@
+{
+  "name": "pysyriatel",
+  "package": "PySyriatel",
+  "version": "1.0.0",
+  "title": "مكتبة pysyriatel — مكتبة syriatel للغة APL للغة APL",
+  "description": "مكتبة syriatel للغة APL. كلمات عربية للغة APL تلف حزمة syriatel.",
+  "entry": "pysyriatel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PySyriatel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysyriatel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysyriatel"
+}
